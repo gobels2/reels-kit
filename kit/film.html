@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>reel</title><link rel="icon" href="data:,">
+<style>
+/* A brand with its own type adds its @font-face rules here (src: url('brand/<file>.woff2'), font-display: block)
+   and gives the family names to R.fonts in its brand.js. */
+html, body { margin: 0; background: #101418; }
+canvas { display: block; height: 100vh; margin: 0 auto; }
+</style>
+</head><body><canvas id="c" width="1080" height="1920"></canvas>
+<!-- after the canvas: film.js takes its context when it loads -->
+<script src="springs.js"></script>
+<script src="reel.js"></script>
+<script src="moves.js"></script>
+<script src="brand/brand.js"></script>
+<script src="film.js"></script>
+<script type="module">
+// a canvas does not wait for a web font: load every @font-face of this page before the first frame
+await Promise.all([...document.fonts].map((f) => f.load()));
+if (BRAND.ready) await BRAND.ready();               // a brand can load its pictures here
+window.READY = true;
+// preview in a browser tab; the render scripts drive renderFrame themselves
+if (!navigator.webdriver) { const s = performance.now(); const loop = (n) => { window.renderFrame(((n - s) / 1000) % window.FILM_DURATION); requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
+</script></body></html>

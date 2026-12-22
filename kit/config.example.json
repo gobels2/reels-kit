@@ -1,0 +1,9 @@
+{
+  "workspace": "~/reels-workspace",
+  "brand": "brands/example",
+  "call": "your-site.com",
+  "forbiddenNames": ["Name Of A Client", "Name Of Another Client"],
+  "language": "en",
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%"
+}
