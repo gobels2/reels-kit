@@ -25,7 +25,7 @@ Um vídeo curto precisa de gancho, de cortes no ritmo e de palavras que cabem no
 
 ## O que você precisa
 
-- Windows 11. Eu testei este kit só no Windows 11. Para esta versão pública eu rodei a instalação, a renderização do filme de demonstração, as checagens e o analisador de ritmo. Não rodei a voz do Edge, a conferência de uma voz e as legendas com o modelo de fala, nem a skill dentro de uma sessão nova do Claude Code.
+- Windows 11. Eu testei este kit só no Windows 11. Para esta versão pública eu rodei a instalação, a renderização do filme de demonstração, as checagens e o analisador de ritmo. Também rodei a skill uma vez em uma sessão nova do Claude Code: ela fez um vídeo de 15,5 segundos com música e efeitos, e as checagens passaram. Não rodei a voz do Edge, a conferência de uma voz nem as legendas com o modelo de fala.
 - [Claude Code](https://claude.com/claude-code)
 - [Git para Windows](https://git-scm.com/download/win), que traz o Git Bash
 - [Node.js](https://nodejs.org) 20 ou mais novo
@@ -96,7 +96,7 @@ Abra uma sessão nova do Claude Code e escreva:
 /reels-kit um vídeo vertical sobre as 34 horas por mês que a gente gasta redigitando pedidos
 ```
 
-Na primeira vez o Claude pergunta as suas configurações: a pasta de trabalho, a sua marca, o texto da chamada, os nomes que nunca podem aparecer e o idioma. Elas ficam em `kit/config.json`, que o git ignora. Depois ele mostra o roteiro antes de fazer o vídeo.
+Na primeira vez, o Claude pergunta o que falta para as suas configurações, como o texto da chamada, os nomes que nunca podem aparecer e a sua marca. Diga também a pasta de trabalho e o idioma, ou ele usa os valores de exemplo (`~/reels-workspace` e inglês). As configurações ficam em `kit/config.json`, que o git ignora. O Claude mostra o roteiro antes de fazer o vídeo.
 
 O vídeo pronto e a capa vão para a pasta `done` da sua pasta de trabalho (`~/reels-workspace/done` com as configurações de exemplo).
 

@@ -25,7 +25,7 @@ A short video needs a hook, cuts on the beat and words that a phone can show. I 
 
 ## What you need
 
-- Windows 11. I tested this kit on Windows 11 only. For this public version I ran the install, the demo render, the checks and the rhythm analyzer. I did not run the Edge voice, the check of a voice and the captions with the speech model, or the skill inside a new Claude Code session.
+- Windows 11. I tested this kit on Windows 11 only. For this public version I ran the install, the demo render, the checks and the rhythm analyzer. I also ran the skill one time in a new Claude Code session: it made a reel of 15.5 seconds with music and effects, and the checks passed. I did not run the Edge voice, the check of a voice or the captions with the speech model.
 - [Claude Code](https://claude.com/claude-code)
 - [Git for Windows](https://git-scm.com/download/win), which brings Git Bash
 - [Node.js](https://nodejs.org) 20 or later
@@ -96,7 +96,7 @@ Open a new Claude Code session and write:
 /reels-kit a vertical video about the 34 hours a month that we spend on retyping orders
 ```
 
-Claude asks for your settings the first time: the workspace folder, your brand, the text of the call, the names that must never appear, and the language. They go into `kit/config.json`, which git ignores. Then it shows you the storyboard before it builds the video.
+The first time, Claude asks for what your settings need, such as the text of the call, the names that must never appear and your brand. Tell it the workspace folder and the language too, or it uses the example values (`~/reels-workspace` and English). The settings go into `kit/config.json`, which git ignores. Claude shows you the storyboard before it builds the video.
 
 The finished video and its cover go to the `done` folder of your workspace (`~/reels-workspace/done` with the example settings).
 
